@@ -7,7 +7,9 @@ authors = [
     { name = "Denocan24", email = "denizduman9915@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "manim>=0.22.1",
+]
 
 [project.scripts]
 ft-animation = "ft_animation:main"
